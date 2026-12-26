@@ -128,7 +128,7 @@ Overall average: 99.2% (Excellent+).
 - Explored real-time monitoring, automation and IoT concepts.
 - **Achievement: Successfully completed the course and Brewery Challenge, receiving a Certificate of Completion.**
 
-### 🤖 Arduino Robot Control
+### 🤖 Arduino-Based Robotic Control and Automation System
 **Robotics & AI Coursework**
 
 - Programmed a Fischer Technik 3D robot using Arduino Uno and C++.
@@ -140,7 +140,7 @@ Overall average: 99.2% (Excellent+).
 ### 🚆 Java Object-Oriented Railway Simulation System
 **February–April 2026**
 
-[View source code and project README](./Java-Railway-Simulation/)
+[View source code and project README](./Java-OOP-Railway-Simulation-System/)
 
 - Developed a command-based railway simulation system using Java.
 - Applied object-oriented programming principles, including inheritance, encapsulation and method overriding.
