@@ -140,6 +140,8 @@ Overall average: 99.2% (Excellent+).
 ### 🚆 Java Object-Oriented Railway Simulation System
 **February–April 2026**
 
+[View source code and project README](./Java-Railway-Simulation/)
+
 - Developed a command-based railway simulation system using Java.
 - Applied object-oriented programming principles, including inheritance, encapsulation and method overriding.
 - Implemented locomotive and carriage management functionality.
