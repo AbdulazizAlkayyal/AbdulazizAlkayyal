@@ -153,7 +153,7 @@ Overall average: 99.2% (Excellent+).
 
 ## 📚 Training & Certifications
 
-- **AI Foundations** – OpenAI Academy (December 2026).
+- **AI Foundations** and **Applied AI Foundations** – OpenAI Academy (December 2026).
 - **i-UG Node-RED Education Course and Brewery Challenge** – i-UG (IBM i User Group).
 - **IELTS Academic** – British Council.
 
