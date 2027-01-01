@@ -132,10 +132,9 @@ Overall average: 99.2% (Excellent+).
 **Robotics & AI Coursework**
 
 - Programmed a Fischer Technik 3D robot using Arduino Uno and C++.
-- Implemented and tested three robot scenarios involving automated movement and control.
-- Used an HC-SR04 ultrasonic sensor for distance detection and sensor-based control.
+- Implemented and tested two robot scenarios: pick and place, and a loading operation.
 - Worked with relay modules and limit switches to control robot movements.
-- Completed practical testing and demonstrated all three scenarios.
+- Completed practical testing of both scenarios.
 
 ### 🚆 Java Object-Oriented Railway Simulation System
 **February–April 2026**
