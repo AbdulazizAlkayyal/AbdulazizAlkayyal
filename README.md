@@ -1,11 +1,11 @@
 
 # 👋 Hi, I'm Abdulaziz Alkayyal
 
-**BSc (Hons) Computer Science Student | Leeds Beckett University | Seeking a 2027 Placement**
+**BSc (Hons) Computer Science Student | Leeds Beckett University | Seeking a 2027/28 Placement Year**
 
 Second-year Computer Science student interested in software development, software engineering, IT systems, databases, robotics and artificial intelligence.
 
-I enjoy developing my technical knowledge through university coursework, practical projects and hands-on training. I am currently looking for a 2027 placement opportunity where I can apply my knowledge, gain industry experience and continue developing my technical and professional skills.
+I enjoy developing my technical knowledge through university coursework, practical projects and hands-on training. I am currently looking for a 2027/28 placement year where I can apply my knowledge, gain industry experience and continue developing my technical and professional skills.
 
 ---
 
@@ -151,6 +151,7 @@ Overall average: 99.2% (Excellent+).
 
 ## 📚 Training & Certifications
 
+- **AI Foundations** – OpenAI Academy (December 2026).
 - **i-UG Node-RED Education Course and Brewery Challenge** – i-UG (IBM i User Group).
 - **IELTS Academic** – British Council.
 
