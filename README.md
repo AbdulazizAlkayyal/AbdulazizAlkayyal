@@ -131,6 +131,8 @@ Overall average: 99.2% (Excellent+).
 ### 🤖 Arduino-Based Robotic Control and Automation System
 **Robotics & AI Coursework**
 
+[View source code and project README](./Arduino-Based-Robotic-Control-System/)
+
 - Programmed a Fischer Technik 3D robot using Arduino Uno and C++.
 - Implemented and tested two robot scenarios: pick and place, and a loading operation.
 - Worked with relay modules and limit switches to control robot movements.
