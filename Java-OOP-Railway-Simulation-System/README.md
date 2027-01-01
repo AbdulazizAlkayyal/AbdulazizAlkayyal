@@ -52,4 +52,4 @@ The university library JAR is not included in this repository. Add the supplied 
 
 ## Notes
 
-This repository contains the source code supplied for the project. The `detachcarriage` command currently validates the locomotive ID and displays a message; it does not implement carriage removal. I ran and tested the program during the coursework, using the supplied university library.
+This folder contains the code I wrote for the project. The railway library was supplied by the university. The `detachcarriage` command currently validates the locomotive ID and displays a message; it does not implement carriage removal. I ran and tested the program during the coursework, using the supplied university library.
